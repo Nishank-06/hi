@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrimeCare Medical Clinic</title>
+    <meta name="description" content="Trusted Healthcare for You and Your Family. Experienced doctors providing quality medical care at PrimeCare Medical Clinic.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for modern, clean icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="ph-fill ph-check-heart"></i>
+                PrimeCare
+            </div>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a href="#contact" class="btn btn-primary nav-btn">Book Appointment</a>
+            <button class="menu-toggle"><i class="ph ph-list"></i></button>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg" style="background-image: url('assets/images/hero.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text-wrapper animate-fade-in-up">
+                <span class="badge">Top Rated Clinic</span>
+                <h1>Trusted Healthcare for You and Your Family</h1>
+                <p>Experienced doctors providing quality medical care in a state-of-the-art facility designed for your comfort and well-being.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary btn-large">
+                        Book Appointment
+                        <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                    <a href="tel:+1234567890" class="btn btn-outline btn-large">
+                        <i class="ph-fill ph-phone-call"></i>
+                        Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Doctor Profile Section -->
+    <section id="about" class="doctor-profile section-padding bg-light">
+        <div class="container">
+            <div class="profile-grid">
+                <div class="profile-image-wrap reveal-left">
+                    <div class="image-border"></div>
+                    <img src="assets/images/doctor.png" alt="Dr. Arjun Mehta" class="profile-image">
+                    <div class="experience-badge">
+                        <span class="num">12+</span>
+                        <span class="text">Years<br>Experience</span>
+                    </div>
+                </div>
+                <div class="profile-content reveal-right">
+                    <div class="section-tag">Meet Our Lead Doctor</div>
+                    <h2 class="section-title">Dr. Arjun Mehta</h2>
+                    <h4 class="qualifications">MBBS, MD</h4>
+                    <p class="doctor-description">
+                        "My commitment is to provide compassionate, personalized, and evidence-based medical care to every patient. I believe in treating the whole person, not just the symptoms, and working together to achieve optimal health."
+                    </p>
+                    <ul class="doctor-highlights">
+                        <li><i class="ph-fill ph-check-circle"></i> Specialized in Internal Medicine</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Patient-first approach to treatment</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Continuous medical education focus</li>
+                    </ul>
+                    <signature class="signature">Dr. Arjun Mehta</signature>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-tag">Our Expertise</div>
+                <h2 class="section-title">Comprehensive Medical Services</h2>
+                <p class="section-subtitle">We offer a wide range of specialized healthcare services to meet the needs of our community.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card reveal-up" style="transition-delay: 100ms;">
+                    <div class="icon-wrapper">
+                        <i class="ph-fill ph-stethoscope"></i>
+                    </div>
+                    <h3>General Consultation</h3>
+                    <p>Comprehensive health assessments and treatment plans for common ailments and health concerns.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="ph-bold ph-arrow-right"></i></a>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="service-card reveal-up" style="transition-delay: 200ms;">
+                    <div class="icon-wrapper">
+                        <i class="ph-fill ph-drop"></i>
+                    </div>
+                    <h3>Diabetes Treatment</h3>
+                    <p>Expert management and personalized treatment plans for Type 1 and Type 2 diabetes care.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="ph-bold ph-arrow-right"></i></a>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="service-card reveal-up" style="transition-delay: 300ms;">
+                    <div class="icon-wrapper">
+                        <i class="ph-fill ph-heart-beat"></i>
+                    </div>
+                    <h3>Preventive Health Checkups</h3>
+                    <p>Proactive total body screening packages to identify potential health issues early on.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="ph-bold ph-arrow-right"></i></a>
+                </div>
+                <!-- Service Card 4 -->
+                <div class="service-card reveal-up" style="transition-delay: 400ms;">
+                    <div class="icon-wrapper">
+                        <i class="ph-fill ph-syringe"></i>
+                    </div>
+                    <h3>Vaccination</h3>
+                    <p>Complete immunization schedules for children and adults against preventable diseases.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="ph-bold ph-arrow-right"></i></a>
+                </div>
+                <!-- Service Card 5 -->
+                <div class="service-card reveal-up" style="transition-delay: 500ms;">
+                    <div class="icon-wrapper">
+                        <i class="ph-fill ph-users"></i>
+                    </div>
+                    <h3>Family Medicine</h3>
+                    <p>Holistic healthcare services catering to patients of all ages, from infants to seniors.</p>
+                    <a href="#contact" class="service-link">Learn More <i class="ph-bold ph-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Why Choose Our Clinic -->
+    <section class="benefits section-padding bg-primary-dark text-white">
+        <div class="container container-narrow">
+            <div class="section-header text-center reveal-up">
+                <div class="section-tag light">PrimeCare Advantage</div>
+                <h2 class="section-title text-white">Why Choose Our Clinic</h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-item reveal-up" style="transition-delay: 100ms;">
+                    <i class="ph-fill ph-user-md"></i>
+                    <h4>Experienced Doctors</h4>
+                    <p>Our medical team comprises highly qualified specialists with decades of combined clinical experience.</p>
+                </div>
+                <div class="benefit-item reveal-up" style="transition-delay: 200ms;">
+                    <i class="ph-fill ph-microscope"></i>
+                    <h4>Modern Equipment</h4>
+                    <p>We utilize cutting-edge medical technology for accurate diagnostics and effective treatments.</p>
+                </div>
+                <div class="benefit-item reveal-up" style="transition-delay: 300ms;">
+                    <i class="ph-fill ph-currency-dollar"></i>
+                    <h4>Affordable Care</h4>
+                    <p>Top-tier healthcare services priced transparently and competitively for everyone's access.</p>
+                </div>
+                <div class="benefit-item reveal-up" style="transition-delay: 400ms;">
+                    <i class="ph-fill ph-hand-heart"></i>
+                    <h4>Patient-Centered Treatment</h4>
+                    <p>Compassionate care focused entirely on your individual health needs, comfort, and recovery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Clinic Gallery -->
+    <section id="gallery" class="gallery section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-tag">Tour Our Facility</div>
+                <h2 class="section-title">World-Class Clinic Environment</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-up">
+                    <img src="assets/images/clinic1.png" alt="Clinic Interior">
+                    <div class="gallery-overlay">
+                        <span>Waiting Area</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up" style="transition-delay: 200ms;">
+                    <img src="assets/images/clinic2.png" alt="Treatment Room">
+                    <div class="gallery-overlay">
+                        <span>Treatment Room</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Patient Testimonials -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-tag">Patient Stories</div>
+                <h2 class="section-title">What Our Patients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-up" style="transition-delay: 100ms;">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="review">"Dr. Mehta is incredibly patient and thorough. The clinic facilities are spotless, and the staff made me feel very welcome during my visit."</p>
+                    <div class="patient">
+                        <div class="avatar">S</div>
+                        <div class="info">
+                            <h5>Sarah M.</h5>
+                            <span>General Checkup</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up" style="transition-delay: 200ms;">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="review">"I've been bringing my family here for years. The convenience of having top-notch pediatric and adult care in one premium facility is unparalleled."</p>
+                    <div class="patient">
+                        <div class="avatar">R</div>
+                        <div class="info">
+                            <h5>Rahul P.</h5>
+                            <span>Family Medicine</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up" style="transition-delay: 300ms;">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                    </div>
+                    <p class="review">"From booking to consultation, everything is incredibly smooth. The modern equipment they use gives me confidence in their diagnosis."</p>
+                    <div class="patient">
+                        <div class="avatar">A</div>
+                        <div class="info">
+                            <h5>Anita D.</h5>
+                            <span>Specialist Consult</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up" style="transition-delay: 400ms;">
+                    <div class="stars">
+                        <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star-half"></i>
+                    </div>
+                    <p class="review">"Managing my diabetes has never been easier since I started consulting here. The personalized approach truly makes a difference."</p>
+                    <div class="patient">
+                        <div class="avatar">K</div>
+                        <div class="info">
+                            <h5>Kiran V.</h5>
+                            <span>Diabetes Care</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Contact & Appointment -->
+    <section id="contact" class="contact section-padding bg-light">
+        <div class="container">
+            <div class="contact-wrapper box-shadow reveal-up">
+                <div class="contact-info bg-primary text-white">
+                    <h2>Get in Touch</h2>
+                    <p>Schedule your visit today or contact us for any medical inquiries.</p>
+                    
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="icon-circle"><i class="ph-fill ph-phone-call"></i></div>
+                            <div>
+                                <h4>Phone Number</h4>
+                                <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon-circle"><i class="ph-fill ph-map-pin"></i></div>
+                            <div>
+                                <h4>Clinic Location</h4>
+                                <p>123 Health Avenue, Medical District<br>New York, NY 10001</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="icon-circle"><i class="ph-fill ph-clock"></i></div>
+                            <div>
+                                <h4>Working Hours</h4>
+                                <p>Mon - Sat: 8:00 AM - 8:00 PM<br>Sunday: Emergency Only</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="appointment-form">
+                    <h2>Book an Appointment</h2>
+                    <form id="bookingForm" action="https://formsubmit.co/pogakunishank06@gmail.com" method="POST">
+                        <input type="hidden" name="_next" value="http://127.0.0.1:53798/Users/pogak/OneDrive/Desktop/demo/primecare/index.html">
+                        <!-- Disable captcha if preferred, or leave it for spam protection -->
+                        <input type="hidden" name="_captcha" value="false">
+                        
+                        <div class="form-grid">
+                            <div class="input-group">
+                                <label>Full Name</label>
+                                <input type="text" name="Full_Name" id="fullName" placeholder="John Doe" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Phone Number</label>
+                                <input type="tel" name="Phone_Number" id="phoneNumber" placeholder="(555) 000-0000" required>
+                            </div>
+                            <div class="input-group">
+                                <label>Service Required</label>
+                                <select name="Service_Required" id="serviceRequired" required>
+                                    <option value="" disabled selected>Select Service</option>
+                                    <option value="general">General Consultation</option>
+                                    <option value="diabetes">Diabetes Treatment</option>
+                                    <option value="checkup">Health Checkup</option>
+                                    <option value="vaccination">Vaccination</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label>Preferred Date</label>
+                                <input type="date" name="Preferred_Date" id="preferredDate" required>
+                            </div>
+                        </div>
+                        <div class="input-group full-width">
+                            <label>Additional Notes (Optional)</label>
+                            <textarea name="Additional_Notes" id="additionalNotes" rows="4" placeholder="Briefly describe your symptoms or requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" id="submitBtn">Confirm Appointment</button>
+                    </form>
+                </div>
+            </div>
+            
+
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                     <i class="ph-fill ph-check-heart"></i>
+                     PrimeCare
+                </div>
+                <p>Delivering premium, compassionate, and comprehensive healthcare services for you and your family.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-twitter-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-linkedin-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#gallery">Clinic Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#">General Consult</a></li>
+                    <li><a href="#">Diabetes Care</a></li>
+                    <li><a href="#">Health Checkups</a></li>
+                    <li><a href="#">Vaccination</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="ph-fill ph-map-pin"></i> 123 Health Ave, NY 10001</p>
+                <p><i class="ph-fill ph-phone-call"></i> +1 (555) 123-4567</p>
+                <p><i class="ph-fill ph-envelope"></i> contact@primecare.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 PrimeCare Medical Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple scroll animation observer
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
